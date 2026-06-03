@@ -1,0 +1,3 @@
+protein_id,feature_file,feature_type,note
+KCR_DEMO_POS_001,structure_features.npy,demo_vector,placeholder structure feature
+KCR_DEMO_NEG_001,structure_features.npy,demo_vector,placeholder structure feature

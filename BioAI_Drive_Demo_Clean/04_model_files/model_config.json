@@ -1,0 +1,10 @@
+{
+  "model_name": "BioAI-Drive demo Kcr predictor",
+  "real_model_target": "BLOSSOM-Kcr or DeepMM-Kcr",
+  "input": "31-aa lysine-centered sequence window",
+  "features": [
+    "BLOSUM62 placeholder",
+    "optional structure feature"
+  ],
+  "threshold": 0.5
+}

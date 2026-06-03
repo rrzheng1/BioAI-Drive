@@ -1,0 +1,3 @@
+patient_id,sample_id,age,sex,diagnosis,tumor_stage
+P-DEMO-001,S-DEMO-001,57,F,lung_cancer,II
+P-DEMO-002,S-DEMO-002,63,M,liver_cancer,III

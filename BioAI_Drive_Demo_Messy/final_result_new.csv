@@ -1,0 +1,4 @@
+protein_id,site,label,experiment,confidence
+KCR_DEMO_POS_001,K8,1,curated_demo,0.91
+KCR_DEMO_POS_002,K5,1,curated_demo,0.88
+KCR_DEMO_NEG_001,K1,0,curated_demo,0.74

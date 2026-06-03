@@ -1,0 +1,11 @@
+relative_path,file_type,purpose,description
+01_sequence_data/demo_proteins.fasta,sequence,FASTA sequence file by extension,BioAI-Drive clean demo asset
+02_structure_data/structure_features.npy,structure,structure or structure-feature file,BioAI-Drive clean demo asset
+02_structure_data/structure_index.csv,structure,structure or structure-feature file,BioAI-Drive clean demo asset
+03_experiment_tables/ptm_experiment_results.csv,table,experiment table,BioAI-Drive clean demo asset
+04_model_files/demo_model_weights.pt,model,model checkpoint file,BioAI-Drive clean demo asset
+04_model_files/model_config.json,model,model configuration file,BioAI-Drive clean demo asset
+05_documents/experiment_notes.txt,document,document or notes file,BioAI-Drive clean demo asset
+05_documents/technical_brief.md,document,document or notes file,BioAI-Drive clean demo asset
+06_sensitive_data/sample_info.csv,sensitive,"sensitive headers detected: age, diagnosis, patient_id, sample_id, sex",BioAI-Drive clean demo asset
+manifest.csv,table,experiment table,BioAI-Drive clean demo asset
